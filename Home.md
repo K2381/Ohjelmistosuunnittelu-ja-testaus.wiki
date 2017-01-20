@@ -14,6 +14,6 @@ Tämä on harjoitustyön etusivu
 
 * Slack: K2381 / Github: K2381
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
