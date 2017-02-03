@@ -26,10 +26,11 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
+Topias Tonteri
 
 ## Asiakastarina
 
