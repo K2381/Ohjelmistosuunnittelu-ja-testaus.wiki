@@ -8,9 +8,9 @@
 ### Ryhmä/segmentti:
 
 
-<p style="color:red"> asdsadsad </p>
+
 
 
 ### Välineet ja vehkeet:
 
-Vuosien kokemus 
+Vuosien kokemus järjestelmien kaatamisesta ja tuhoamisesta.
