@@ -1,3 +1,3 @@
 #Persoona 1
 
-()[%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22image%3Bhtml%3D1%3BlabelBackgroundColor%3D%23ffffff%3Bimage%3Dimg%2Flib%2Fclip_art%2Fpeople%2FSoldier_128x128.png%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22140%22%20y%3D%22290%22%20width%3D%22500%22%20height%3D%22350%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E]
+()[]
