@@ -1,3 +1,3 @@
 #Persoona 1
 
-()[https://i.imgur.com/a9zP6eg.png]
+[](img/lib/clip_art/people/Soldier_128x128.png)
