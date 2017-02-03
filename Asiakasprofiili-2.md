@@ -8,7 +8,7 @@
 ### Ryhmä/segmentti:
 
 
-<p color: red asdsadsad /p>
+<p> color: red asdsadsad </p>
 
 
 ### Välineet ja vehkeet:
