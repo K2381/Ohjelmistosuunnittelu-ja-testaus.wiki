@@ -39,6 +39,7 @@ Topias Tonteri
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 [Asiakasprofiili 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-1)
+<br>
 [Asiakasprofiili 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-2)
 
 ## Sidosryhmäkuva (Stakeholder map)
