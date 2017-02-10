@@ -57,12 +57,11 @@ Topias Tonteri
 
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 |  | Mikä osa-alue | Kuka vastaa | 
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
