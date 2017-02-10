@@ -74,21 +74,15 @@ Topias Tonteri
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 |  | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | 
+| GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue |  
+| GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue |
+| GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Mikä osa-alue | 
+| GENREQ005 |  | Mikä osa-alue |
 
 
-
-## Yleiset käyttötapaukset (General Use Cases)
-
-
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
@@ -97,7 +91,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Mahdollinen "Help" valikko | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
@@ -123,7 +117,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Palvelun pitää arvioida työ joka kerta oikein. | Luotettavuus | Kuka vastaa | 
+| REQ00x | Tietoja voi katsoa vain ne joilla on siihen oikeus. | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
@@ -133,7 +127,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vain  | Tietoturva | Kuka vastaa | 
+| REQ00x | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
