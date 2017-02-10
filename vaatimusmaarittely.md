@@ -24,6 +24,7 @@
 ### Palvelukuvaus
 
 
+
 ### Vaatimusmäärittelytyön tilaaja
 
 Karo Saharinen
@@ -108,7 +109,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Palvelun pitää arvioida työ joka kerta oikein. | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
@@ -118,7 +119,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Vain  | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
