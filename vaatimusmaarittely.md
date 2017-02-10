@@ -38,7 +38,8 @@ Topias Tonteri
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-
+![Asiakasprofiili 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-1)
+![Asiakasprofiili 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-2)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
@@ -61,9 +62,9 @@ Topias Tonteri
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | Kuka vastaa | 
 | GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 |  | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Mikä osa-alue | Kuka vastaa | 
+| GENREQ005 |  | Mikä osa-alue | Kuka vastaa | 
 
 
 
