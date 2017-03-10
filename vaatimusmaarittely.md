@@ -92,8 +92,8 @@ Topias Tonteri
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Mahdollinen "Help" valikko | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ002 | Palvelu toimii vähintään internet explorer,mozilla firefox ja google chrome selaimilla. | Mikä osa-alue | Kuka vastaa | 
+| REQ003 | Palvelu toimii vähintään windows, android ja IOS puhelimilla. | Mikä osa-alue | Kuka vastaa | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
@@ -128,10 +128,10 @@ Topias Tonteri
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
+| REQ00x | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
+| REQ00x | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | Kuka vastaa | 
+| REQ00x | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
@@ -139,7 +139,7 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Palvelu skaalautuu pienempiinkin näyttöihin esimerkiksi puhelimen näyttö. | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
