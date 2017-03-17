@@ -75,7 +75,7 @@ Topias Tonteri
 
 
 | Id | Vaatimuksen kuvaus | kategoria | 
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | 
 | GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue |  
 | GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue |
