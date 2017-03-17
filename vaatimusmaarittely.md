@@ -116,11 +116,11 @@ Topias Tonteri
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Tietoja voi katsoa vain ne joilla on siihen oikeus. | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria | 
+|:-:|:-:|:-:|
+| REQ00x | Tietoja voi katsoa vain ne joilla on siihen oikeus. | Luotettavuus |
+| REQ00x | Vaatimus? | Luotettavuus |
+| REQ00x | Vaatimus? | Luotettavuus | 
 
 
 ### Tietoturva?
@@ -138,13 +138,13 @@ Topias Tonteri
 ### Käytettävyys
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Palvelu skaalautuu pienempiinkin näyttöihin esimerkiksi puhelimen näyttö. | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria | 
+|:-:|:-:|:-:|
+| REQ00x | Palvelu skaalautuu pienempiinkin näyttöihin esimerkiksi puhelimen näyttö. | Käytettävyys | 
+| REQ00x | Vaatimus? | Käytettävyys | 
+| REQ00x | Vaatimus? | Käytettävyys | 
+| REQ00x | Vaatimus? | Käytettävyys | 
+| REQ00x | Vaatimus? | Käytettävyys | 
 
 
 ## Palvelu MockUp-prototyyppi
