@@ -126,13 +126,13 @@ Topias Tonteri
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|
 | REQ00x | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
 | REQ00x | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
 | REQ00x | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
 | REQ00x | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | Kuka vastaa | 
 | REQ00x | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+
 
 ### Käytettävyys
 
