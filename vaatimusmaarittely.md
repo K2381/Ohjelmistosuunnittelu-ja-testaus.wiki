@@ -106,10 +106,10 @@ Topias Tonteri
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+|:-:|:-:|:-:|
+| REQ00x | Järjestelmän tulee pystyä hallitsemaan vähintään 100 yhtäaikaista käyttäjää. | Suorituskyky |
+| REQ00x | Järjestelmän tulee toimia enintään 700ms vasteajalla | Suorituskyky |
+
 
 ### Luotettavuus?
 
