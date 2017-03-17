@@ -126,13 +126,13 @@ Topias Tonteri
 ### Tietoturva?
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| SEC001 | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
-| SEC002 | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
-| SEC003 | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
-| SEC004 | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | Kuka vastaa | 
-| SEC005 | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria | 
+|:-:|:-:|:-:|
+| SEC001 | SSL-Sertifikaatti  | Tietoturva |
+| SEC002 | Palvelu käyttää salattua yhteyttä | Tietoturva |
+| SEC003 | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | 
+| SEC004 | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | 
+| SEC005 | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva |
 
 
 ### Käytettävyys
