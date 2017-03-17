@@ -80,7 +80,7 @@ Topias Tonteri
 | GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue |  
 | GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue |
 | GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Mikä osa-alue | 
-| GENREQ005 |  | Mikä osa-alue |
+| GENREQ005 | Palvelun tulee olla käytettävissä 24/7 | Mikä osa-alue |
 
 
 
@@ -89,13 +89,14 @@ Topias Tonteri
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Mahdollinen "Help" valikko | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Palvelu toimii vähintään internet explorer,mozilla firefox ja google chrome selaimilla. | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Palvelu toimii vähintään windows, android ja IOS puhelimilla. | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| REQ001 | Mahdollinen "Help" valikko | Mikä osa-alue |  
+| REQ002 | Palvelu toimii vähintään internet explorer,mozilla firefox ja google chrome selaimilla. | Mikä osa-alue | 
+| REQ003 | Palvelu toimii vähintään windows, android ja IOS puhelimilla. | Mikä osa-alue |
+| REQ004 | Palveluun pitää pystyä kirjautumaan sisään. | Mikä osa-alue | 
+
+ 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -127,11 +128,11 @@ Topias Tonteri
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
-| REQ00x | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
-| REQ00x | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
-| REQ00x | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | Kuka vastaa | 
-| REQ00x | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva | Kuka vastaa | 
+| SEC001 | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
+| SEC002 | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
+| SEC003 | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
+| SEC004 | Salasana palveluun tulee käyttää vähintään yhtä isoa kirjainta ja erikoismerkkiä. | Tietoturva | Kuka vastaa | 
+| SEC005 | Salasana pitää olla vähintään 10 merkkiä pitkä. | Tietoturva | Kuka vastaa | 
 
 
 ### Käytettävyys
