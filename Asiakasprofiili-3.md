@@ -1,16 +1,13 @@
 # Persoona 3
 
- * Pena åhlström
- * Pena on 30-vuotias elämäänsä kyllästynyt.
-
- * Arvo: Pahantekijä
+ * Timo-Pekka Tötterstrom
+ * Timo-Pekka 
+ * Arvo: 
 
 ### Ryhmä/segmentti:
 
 
 
-
-
 ### Välineet ja vehkeet:
 
-Vuosien kokemus järjestelmien kaatamisesta ja tuhoamisesta.
+
