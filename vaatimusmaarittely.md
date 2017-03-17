@@ -126,7 +126,7 @@ Topias Tonteri
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | REQ00x | SSL-Sertifikaatti  | Tietoturva | Kuka vastaa | 
 | REQ00x | Palvelu käyttää salattua yhteyttä | Tietoturva | Kuka vastaa | 
 | REQ00x | Palvelu käyttää kaksivaiheista vahvistusta | Tietoturva | Kuka vastaa | 
