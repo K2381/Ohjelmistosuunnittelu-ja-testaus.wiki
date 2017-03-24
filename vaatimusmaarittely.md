@@ -35,7 +35,7 @@ Topias Tonteri
 
 ## Asiakastarina
 
-
+Opiskelija on saanut opintonsa siihen pisteeseen,...
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
