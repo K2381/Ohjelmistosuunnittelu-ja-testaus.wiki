@@ -35,7 +35,7 @@ Topias Tonteri
 
 ## Asiakastarina
 
-Opiskelija on saanut opintonsa siihen pisteeseen,...
+Oppilas kirjautuu palveluun tunnuksillaan ja ehdottaa opinnäytetyön aihetta koulutusvastaavalle, joka hyväksyy tai hylkää ehdotuksen. Hyväksyttyä ehdotusta opiskelija alkaa työstämään. Kun työ on saatu jonkinlaiseen vaiheeseen opiskelija lataa työnsä palveluun ja näkee sieltä ohjaajilta kommentteja ja parannusehdotuksia. Kun työ on valmis opinnäytetyö arvioidaan palvelua käyttämällä ja opiskelija näkee ketkä kaikki ovat jo arvioineet työnsä (1. ohjaaja, 2. ohjaaja, koulutusvastaava,vertainen ja itsearvio.) ja hyvällä tuurilla opiskelija valmistuu.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
