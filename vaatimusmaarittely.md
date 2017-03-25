@@ -76,8 +76,8 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
-| Käyttötapaus LOREM IPSUM1 | [Use Case 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
-| Käyttötapaus LOREM IPSUM2 | [Use Case 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
+| Työn arviointi | [Use Case 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-1) | - |
+| | [Use Case 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-2) | - |
 
 
 
