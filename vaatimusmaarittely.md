@@ -57,7 +57,7 @@ Oppilas kirjautuu palveluun tunnuksillaan ja ehdottaa opinnäytetyön aihetta ko
 
 
 
-![](https://i.imgur.com/BeEs2PS.png)
+![](https://i.imgur.com/i3Bmtz5.png)
 
 ## Asiakaspolku (Customer Journey)
 
