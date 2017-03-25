@@ -9,7 +9,7 @@ Yleiskuvaus: Palvelun käyttäjä arvioi työn.
 
 
 
-###Laatija: Topias Tonteri
+### Laatija: Topias Tonteri
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
   * Prosessi:	Opinnäytetyön arviointiprosessi
