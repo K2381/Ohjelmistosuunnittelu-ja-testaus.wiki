@@ -1,26 +1,25 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. *Käyttäjätietojen muutos*
+## TYÖN ARVIOINTI
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus: Palvelun käyttäjä arvioi työn.
 
 ## Kuva
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Actor%20ja%20case.png)
+![]()
 
 
 
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija: Topias Tonteri
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Prosessi:	Opinnäytetyön arviointiprosessi
+  
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Arvioija	Lukuoikeudet
+  * rooli 2	Työntekijä	Luku- ja kirjoitusoikeudet
+  * rooli 3	Ylläpitäjä	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
@@ -68,4 +67,3 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
 
-Kiitokset alkuperäisen tekijöille!
