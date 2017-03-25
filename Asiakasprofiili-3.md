@@ -9,8 +9,8 @@
 
 ### Ryhmä/segmentti:
 
-
+Arvioija.
 
 ### Välineet ja vehkeet:
 
-
+Kokemusta arvionnista.
