@@ -61,9 +61,9 @@ Oppilas kirjautuu palveluun tunnuksillaan ja ehdottaa opinnäytetyön aihetta ko
 
 ## Asiakaspolku (Customer Journey)
 
+Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
-
-![]()
+![](https://i.imgur.com/BF9ZlBo.png)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
