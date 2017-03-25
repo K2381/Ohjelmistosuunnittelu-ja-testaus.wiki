@@ -43,13 +43,13 @@ Oppilas kirjautuu palveluun tunnuksillaan ja ehdottaa opinnäytetyön aihetta ko
 <br>
 [Asiakasprofiili 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-2)
 <br>
-[Asiakasprofiili 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-3)
+[Asiakasprofiili 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-3)
 <br>
-[Asiakasprofiili 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-4)
+[Asiakasprofiili 4](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-4)
 <br>
-[Asiakasprofiili 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-5)
+[Asiakasprofiili 5](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-5)
 <br>
-[Asiakasprofiili 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-6)
+[Asiakasprofiili 6](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiili-6)
 
 
 
