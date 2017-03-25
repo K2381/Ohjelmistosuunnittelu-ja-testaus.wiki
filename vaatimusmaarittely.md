@@ -61,6 +61,10 @@ Oppilas kirjautuu palveluun tunnuksillaan ja ehdottaa opinnäytetyön aihetta ko
 
 ## Asiakaspolku (Customer Journey)
 
+### Touchpoint kuva
+
+![](https://i.imgur.com/F5AD0OC.png)
+
 Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 ![](https://i.imgur.com/BF9ZlBo.png)
