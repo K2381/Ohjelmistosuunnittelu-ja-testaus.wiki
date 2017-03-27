@@ -17,9 +17,11 @@ Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	Arvioija	   \t     Luku- ja kirjoitusoikeudet
-  * rooli 2	Opinnäytetyöntekijä \t	Lukusoikeudet
-  * rooli 3	Ylläpitäjä	     \t   Kaikki oikeudet
+  * rooli 1	Arvioija	        Luku- ja kirjoitusoikeudet
+  * rooli 2	Opinnäytetyöntekijä 	Lukusoikeudet
+***
+
+  * rooli 3	Ylläpitäjä	        Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
