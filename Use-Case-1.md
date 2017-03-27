@@ -17,8 +17,8 @@ Yleiskuvaus: Palvelun käyttäjä arvioi työn.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	Arvioija	Lukuoikeudet
-  * rooli 2	Työntekijä	Luku- ja kirjoitusoikeudet
+  * rooli 1	Arvioija	Luku- ja kirjoitusoikeudet
+  * rooli 2	Työntekijä	Lukusoikeudet
   * rooli 3	Ylläpitäjä	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
