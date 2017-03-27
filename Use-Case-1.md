@@ -4,7 +4,7 @@ Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
 
 ## Kuva
 
-![]()
+![](https://i.imgur.com/wFiWTWG.png)
 
 
 
@@ -29,7 +29,7 @@ Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
 ### Käyttötapauksen kuvaus
 
   * 1	Arvioija lukee opinnäytetyön.
-  * 2	Järjestelmä tarkistaa vielä onko arvioijalla oikeus arvioida kyseistyä työtä. (P2)
+  * 2	Järjestelmä tarkistaa vielä onko arvioijalla oikeus arvioida/lukea kyseistyä työtä. (P2)
   * 3	Järjestelmä tallentaa arvionnin tuloksen tietokantaan.
   * 4	Jäjestelmä ilmoittaa kun tallentaminen onnistui/epäonnistui. (P1)
 
