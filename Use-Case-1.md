@@ -15,18 +15,18 @@ Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
   * Prosessi:	Opinnäytetyön arviointiprosessi
   
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
   * rooli 1	Arvioija	        Luku- ja kirjoitusoikeudet
   * rooli 2	Opinnäytetyöntekijä 	Lukusoikeudet
-***
-
   * rooli 3	Ylläpitäjä	        Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
+
+Arvioija on kirjautunut järjestelmään tunnuksilla joilla on oikeudet arvioida töitä. Työn tehnyt opiskelija on ladannut tiedoston palveluun, joka on valmis 
+
 
 ### Käyttötapauksen kuvaus
 
