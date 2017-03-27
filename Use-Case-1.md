@@ -1,6 +1,6 @@
-## TYÖN ARVIOINTI
+## Opinnäytetyön arvionti
 
-Yleiskuvaus: Palvelun käyttäjä arvioi työn.
+Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
 
 ## Kuva
 
@@ -17,9 +17,9 @@ Yleiskuvaus: Palvelun käyttäjä arvioi työn.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	Arvioija	Luku- ja kirjoitusoikeudet
-  * rooli 2	Työntekijä	Lukusoikeudet
-  * rooli 3	Ylläpitäjä	Kaikki oikeudet
+  * rooli 1	Arvioija	        Luku- ja kirjoitusoikeudet
+  * rooli 2	Opinnäytetyöntekijä	Lukusoikeudet
+  * rooli 3	Ylläpitäjä	        Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
