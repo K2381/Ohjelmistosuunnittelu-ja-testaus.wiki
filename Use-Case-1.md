@@ -23,14 +23,12 @@ Yleiskuvaus: Palvelun käyttäjä arvioi opinnäytetyön.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa.
-
-Arvioija on kirjautunut järjestelmään tunnuksilla joilla on oikeudet arvioida töitä. Työn tehnyt opiskelija on ladannut tiedoston palveluun, joka on valmis 
+  * Arvioija on kirjautunut järjestelmään tunnuksilla joilla on oikeudet arvioida töitä. Järjestelmä tarkistaa mitä töitä arvioijalla on oikeus arvioida/lukea. Arvioija on "työnarviointi" osiossa. Työn tehnyt opiskelija on ladannut tiedoston palveluun.
 
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
+  * 1	Arvioija lukee opinnäytetyön.
   * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
   * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
 (P1)
