@@ -74,10 +74,10 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 ![]()
 
-| Käyttötapaus | Linkki | Muuta |
-|:-:|:-:|:-:|
-| Työn arviointi | [Use Case 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-1) | - |
-| | [Use Case 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-2) | - |
+| Käyttötapaus | Linkki |
+|:-:|:-:|
+| Opinnäytetyön arviointi | [Use Case 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-1) |
+| | [Use Case 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-2) |
 
 
 
