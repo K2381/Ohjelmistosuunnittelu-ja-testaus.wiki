@@ -8,13 +8,13 @@ Yleiskuvaus: Käyttäjä lataa työnsä palveluun.
 
 
 
-### Laatija	Kirjataan laatijan nimi.
+### Laatija	Topias Tonteri
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 15.03.17 / V. 0.01
   * Prosessi: Opinnäytetyön palautusprosessi.	
   
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
   * rooli 1	Opinnäytetyöntekijä	Palautus- ja poisto oikeus.
   * rooli 2	Ylläpitäjä	        Kaikki oikeudet
