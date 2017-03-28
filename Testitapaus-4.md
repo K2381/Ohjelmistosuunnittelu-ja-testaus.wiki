@@ -17,6 +17,7 @@ Opinnäytetyön lataamista palveluun
 ### Lähde testille
 
 * [Ominaisuus 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3)
+* [Use case 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Use-Case-2)
 
 ### Alkutilanne (Pre-state): 
 
