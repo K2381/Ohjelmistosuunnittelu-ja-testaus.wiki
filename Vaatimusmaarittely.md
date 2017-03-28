@@ -163,8 +163,9 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![](https://i.gyazo.com/3219d9079cf9ad38436acd46a930918c.png)
 
+[Prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF82TnZNeTV2bU5NZGlNNFRXczlmVUtLcXNOQjJHUW1YdQ==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
