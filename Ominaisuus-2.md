@@ -1,12 +1,10 @@
-# Ominaisuus XXXXXXX
-
-* Ominaisuuden vastuuhenkilö: Marko Polo
+# Ominaisuus kielen vaihto
+* Ominaisuuden vastuuhenkilö: Topias Tonteri
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Kaikki palvelun käyttäjät eivät pakosti ymmärrä suomea, joten palvelusta löytyy kielen vaihto ominaisuus. (Suomi/Ruotsi/Englanti)
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
@@ -18,28 +16,28 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* "En ymmärrä suomen kieltä hyvin" - Asiakas
+* "I understand nothing from this page" - Asiakas
+
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![]()
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Palvelun tulee olla myös ruotsiksi ja englanniksi.
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Palvelun tulee olla samannäköinen eri kielillä.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Kielen vaihtaminen ei saa vaikuttaa palvelun toiminnallisuuksiin.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
@@ -56,9 +54,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ###  Aikataulu
 
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Status | 
+|:----:|
+| Hyväksytty | 
 
 
 
