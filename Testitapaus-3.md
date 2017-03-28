@@ -13,7 +13,7 @@
 
 ### Testitapauksen kuvaus
 
-Käyttäjä vaihtaa kielen englanniksi 
+Käyttäjä vaihtaa kielen englanniksi , ruotsiksi ja takaisin suomeksi
 
 ### Lähde testille
 
