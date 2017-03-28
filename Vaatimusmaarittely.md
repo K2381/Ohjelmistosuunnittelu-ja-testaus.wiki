@@ -4,15 +4,15 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmätjaprofiilikuvaukset)
-* [Sidosryhmäkuva](#sidosryhmäkuva)
-* [Asiakaspolku](#Asiakaspolku(Customer Journey))
-* [Yleinen käyttötapaus](#yleinen käyttötapaus)
-* [Yleiset toiminnalliset vaatimukset](#yleiset toiminnalliset vaatimukset)
-* [Yleiset ei-toiminnalliset vaatimukset](#yleiset ei-toiminnalliset vaatimukset)
-* [Palvelu MockUp](#palvelu mockup)
-* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
-* [Lähteet](#lähteet)
+* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmäkuva]()
+* [Asiakaspolku]()
+* [Yleinen käyttötapaus]()
+* [Yleiset toiminnalliset vaatimukset]()
+* [Yleiset ei-toiminnalliset vaatimukset]()
+* [Palvelu MockUp]()
+* [Tärkeimmät ominaisuudet]()
+* [Lähteet]()
 
 ## Johdatus
 
