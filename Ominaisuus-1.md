@@ -17,7 +17,7 @@ Käyttäjä voi halutessaan vaihtaa salasanan.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![]()
+![](https://i.gyazo.com/58c25d9051235f953c4337e98025ee5f.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
