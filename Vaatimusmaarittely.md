@@ -4,18 +4,15 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät ja profiilikuvaukset)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
+* [Asiakaspolku](#asiakaspolku)
+* [Yleinen käyttötapaus](#yleinen käyttötapaus)
+* [Yleiset toiminnalliset vaatimukset](#yleiset toiminnalliset vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#yleiset ei-toiminnalliset vaatimukset)
+* [Palvelu MockUp](#palvelu mockup)
+* [Tärkeimmät ominaisuudet](#tärkeimmät ominaisuudet)
+* [Lähteet](#lähteet)
 
 ## Johdatus
 
