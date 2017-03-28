@@ -1,26 +1,28 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID1239
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Topias Tonteri
+  * Testitapauksen hyväksyjä: Topias Tonteri
+  * Luontipvm : 21.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 21.03.2017 - Topias Tonteri - testitapaus luotu
+* versio 0.1 - 21.03.2017 - Topias Tonteri - testitapaus testattu
+* versio 0.1 - 21.03.2017 - Topias Tonteri - testitapaus hyväksytty
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Opinnäytetyön lataamista palveluun
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
-* vaatimus,ominaisuus,
+* [Ominaisuus 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Käyttäjä on rekistöröitynyt palveluun
+* Käyttäjä on kirjautunut sisälle
+* Käyttäjällä on .pdf tai .docx tiedosto valmiina 
 
 ### Testiaskeleet (Test Steps)
 
@@ -28,22 +30,20 @@ Minkä pohjalta testi on suunniteltu?
 Askel ja odotettu tulos
 
  1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 
+* Käyttäjä painaa "työn palautus" painikkeesta 
+ 2. Step 
+* Käyttäjä raahaa tiedoston tiedoston palautus laatikkoon
+ 3. Step 
+* Järjestelmä ilmoittaa latauksen onnistumisesta
+
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Testaajalla pitää olla valmiina .pdf tai .docx tiedosto
 
 ### Testin lopputilanne (End-State)
 
+Käyttäjä saa onnistuneesti ladattua tiedoston palvelimelle
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
