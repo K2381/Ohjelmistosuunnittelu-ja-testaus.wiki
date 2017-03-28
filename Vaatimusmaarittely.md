@@ -12,6 +12,7 @@
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
+* [Testitapaukset]()
 * [Lähteet]()
 
 ## Johdatus
@@ -173,6 +174,15 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 | [Ominaisuus 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3) |
 
 
+## Testitapaukset
+
+| Testi |
+| :-: |
+| [Palveluun kirjautuminen](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1) |
+| [Salasanan vaihto](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2) |
+| [Kielen vaihto](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3) |
+| [Opinnäytetyön lataaminen palveluun](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4) |
+| [Unohtuneen salasanan vaihto](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5) |
 
 
 
