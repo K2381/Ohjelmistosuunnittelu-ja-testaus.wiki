@@ -1,49 +1,53 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID1237
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Topias Tonteri
+  * Testitapauksen hyväksyjä: Topias Tonteri
+  * Luontipvm : 12.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 12.03.2017 - Topias Tonteri - testitapaus luotu
+* versio 0.1 - 12.03.2017 - Topias Tonteri - testitapaus testattu
+* versio 0.1 - 12.03.2017 - Topias Tonteri - testitapaus Hyväksytty
+
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Unohtuneen salasanan vaihto
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+
+* | REQ005 | Palvelussa voi palauttaa unohtuneen salasanan |
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Käyttäjä on rekistöröitynyt palveluun, mutta ei muista salasanaa
 
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
+ 1. Step
+* Käyttäjä painaa "unohditko salasanan" painikkeesta
+ 2. Step 
+* Käyttäjä kirjoittaa saman sähköposti osoitteen sähköposti laatikkoon
+ 3. Step 
+* Käyttäjä painaa palauta painikkeesta
+ 4. Step 
+* Käyttäjä seuraa sähköposti viestissä saamiaan ohjeita
+ 5. Step 
+* Käyttäjä yrittää kirjautua uudestaan palveluun uudella salasanallaan
+ 6. Step 
+* Käyttäjä pääsee kirjautumaan sisään onnistuneesti
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
  
-### Huomioitava testin aikana
 
-* Huomio 1
 
 ### Testin lopputilanne (End-State)
 
+Käyttäjä saa onnistuneesti nollattua salasanansa ja pääsee kirjautumaan palveluun.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
