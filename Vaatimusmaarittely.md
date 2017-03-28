@@ -131,8 +131,7 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
 | REQ00x | Tietoja voi katsoa vain ne joilla on siihen oikeus. | Luotettavuus |
-| REQ00x | Vaatimus? | Luotettavuus |
-| REQ00x | Vaatimus? | Luotettavuus | 
+
 
 
 ### Tietoturva?
@@ -153,10 +152,7 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
 | REQ00x | Palvelu skaalautuu pienempiinkin näyttöihin esimerkiksi puhelimen näyttö. | Käytettävyys | 
-| REQ00x | Vaatimus? | Käytettävyys | 
-| REQ00x | Vaatimus? | Käytettävyys | 
-| REQ00x | Vaatimus? | Käytettävyys | 
-| REQ00x | Vaatimus? | Käytettävyys | 
+
 
 
 ## Palvelu MockUp-prototyyppi
