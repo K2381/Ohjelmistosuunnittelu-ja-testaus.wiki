@@ -38,8 +38,8 @@ Käyttäjä voi halutessaan vaihtaa salasanan.
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2]() | --- | |
+| [Testitapaus 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Vaatimus: GENREQ005  | Topias Tonteri |
+| [Testitapaus 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2) | Ominaisuus 1 | Topias Tonteri |
 
 
 
