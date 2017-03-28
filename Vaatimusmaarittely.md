@@ -172,11 +172,11 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1) | | |
-| [Ominaisuus 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2) | | |
-| [Ominaisuus 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3) | | |
+| Ominaisuus |
+| :-: |
+| [Ominaisuus 1](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1) |
+| [Ominaisuus 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2) | 
+| [Ominaisuus 3](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3) |
 
 
 
