@@ -1,49 +1,59 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID1236
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Topias Tonteri
+  * Testitapauksen hyväksyjä: Topias Tonteri
+  * Luontipvm : 21.02.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 21.02.2017 - Topias Tonteri - testitapaus luotu
+* versio 0.1 - 21.02.2017 - Topias Tonteri - testitapaus testattu
+* versio 0.1 - 21.02.2017 - Topias Tonteri - testitapaus hyväksytty
+
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Käyttäjä vaihtaa kielen englanniksi 
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+
+* [Ominaisuus 2](https://github.com/K2381/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Käyttäjä on tehnyt tunnukset palveluun
+* Käyttäjä on kirjautunut sisään
 
 ### Testiaskeleet (Test Steps)
 
 
-Askel ja odotettu tulos
-
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Step
+* Käyttäjä painaa asetukset painiketta
+ 2. Step 
+* Käyttäjä painaa "english" painiketta
+ 3. Step 
+* Käyttäjä painaa takaisin painiketta ja tarkistaa, että käännökset näyttävät oikeilta
+ 4. Step 
+* Käyttäjä painaa asetukset painiketta
+ 5. Step 
+* Käyttäjä painaa "svenska" painiketta
+ 6. Step 
+* Käyttäjä painaa takaisin painiketta ja tarkistaa, että käännökset näyttävät oikeilta
+ 7. Step 
+* Käyttäjä painaa asetukset painiketta
+ 8. Step 
+* Käyttäjä painaa "suomi" painiketta
+ 9. Step
+* Käyttäjä painaa takaisin painiketta ja tarkistaa, että käännökset näyttävät oikeilta
  
-### Huomioitava testin aikana
 
-* Huomio 1
 
 ### Testin lopputilanne (End-State)
 
+Palvelu kääntyi onnistuneesti kaikille kielille.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS
