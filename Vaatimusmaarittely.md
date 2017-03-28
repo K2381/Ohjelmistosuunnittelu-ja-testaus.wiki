@@ -87,11 +87,11 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 | Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|
-| GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Mikä osa-alue | 
-| GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Mikä osa-alue |  
-| GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Mikä osa-alue |
-| GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Mikä osa-alue | 
-| GENREQ005 | Palvelun tulee olla käytettävissä 24/7 | Mikä osa-alue |
+| GENREQ001 | Ohjelmalla ei voi arvioda kuin kerran yhtä aihealuetta. | Yleinen | 
+| GENREQ002 | Ohjelma on mahdollista saada englanniksi,suomeksi ja ruotsiksi. Suomi kuitenkin oletettuna kielenä. | Yleinen |  
+| GENREQ003 | Ohjelma näyttää ketkä ovat työn jo arvioineet. | Yleinen |
+| GENREQ004 | Työn tekijä pystyy katsomaan jo saatuja arvosanoja työstään. | Yleinen | 
+| GENREQ005 | Palvelun tulee olla käytettävissä 24/7 | Yleinen |
 
 
 
@@ -102,10 +102,11 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| REQ001 | Mahdollinen "Help" valikko | Mikä osa-alue |  
-| REQ002 | Palvelu toimii vähintään internet explorer,mozilla firefox ja google chrome selaimilla. | Mikä osa-alue | 
-| REQ003 | Palvelu toimii vähintään windows, android ja IOS puhelimilla. | Mikä osa-alue |
-| REQ004 | Palveluun pitää pystyä kirjautumaan sisään. | Mikä osa-alue | 
+| REQ001 | Mahdollinen "Help" valikko | Toiminnallinen |  
+| REQ002 | Palvelu toimii vähintään internet explorer,mozilla firefox ja google chrome selaimilla. | Toiminnallinen | 
+| REQ003 | Palvelu toimii vähintään windows, android ja IOS puhelimilla. | Toiminnallinen |
+| REQ004 | Palveluun pitää pystyä kirjautumaan sisään. | Toiminnallinen |
+| REQ005 | Palvelussa voi palauttaa unohtuneen salasanan | Toimminnallinen |  
 
  
 
@@ -180,61 +181,6 @@ Asiakaspolku oppilaan näkökulmasta (Asiaskasprofiili 1)
 
 
 
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
 
 
 ### Dokumentit, standardit ja lähteet
@@ -247,8 +193,5 @@ ER-kaavio
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
 
