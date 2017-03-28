@@ -16,10 +16,11 @@
 
 ## Johdatus
 
-
+Vaatimusmäärittelyn aiheena on opinnäytetyön arviointi palvelu, jonka tarkoitus on helpottaa opinnäytetyön arviointia ja palautusta.
 
 ### Palvelukuvaus
 
+Netissä toimiva palvelu, jonka tarkoitus on helpottaa opinnäytetyön palautusta ja arviointia.
 
 
 ### Vaatimusmäärittelytyön tilaaja
