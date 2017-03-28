@@ -1,7 +1,7 @@
 # Ominaisuus salasanan vaihto
 
 * Ominaisuuden vastuuhenkilö: Topias Tonteri
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Hyväksytty)
 
 ### Kuvaus
 
